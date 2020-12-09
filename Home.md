@@ -1,1 +1,1 @@
-Welcome to the JavaLearning wiki!
+Personal wiki for documenting java learning.

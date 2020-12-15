@@ -14,7 +14,9 @@ Pointers:
     * stream()
     * parallelStream()
     * toArray()
-
+* Iterator is a feature for synchronous processing. Instead of send a complete arraylist we can send a iterator.
+    * Iterator has three methods: hasNext(), next() and remove()
+    * We can move in only forward direction.
 
 
 

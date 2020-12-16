@@ -1,9 +1,11 @@
 Java Streams:
 * Aids functional programming and asynchronous processing.
-* Streams have intermediate process:
+* Its not a data structure it just processes data. 
+* We can use stream processing with arrays, collections and I/O. 
+* Streams have intermediate operations:
     * filter
     * map
-* Terminal process in stream:
+* Terminal operations in stream:
     * collect
     * forEach
 

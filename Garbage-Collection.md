@@ -29,6 +29,38 @@
 
 ***
 
+**GC Performance parameters:**
+* Memory: How much memory GC is using?
+* Throughput: Average code running time / Average gc running time.
+* Latency: Average code pause time when gc is running.
+
+**Generational Hypothesis**
+* Young objects can die faster and old objects can last longer.
+* Most of the GC algorithms follow the assumption of _generational hypothesis_.
+* In Java most of the algorithms divides the heap into old and young region.
+* Assumption: Old region requires less monitoring.
+* GC is triggered based free memory of old region.
+* In young region: GC is more frequent.
+* In young region we have three sub regions.
+   * Eden region.
+   * survivor 1.
+   * survivor 2.
+  
+**Mark and Copy**
+* Young region algorithm.
+* Objects are created in _eden_ region.
+* When objects survive after GC they are moved from _eden_ to _survivor1_ and _eden_ is cleaned.
+* Again objects are created in _eden_ region.
+* When objects survive after GC they are moved from _eden_ to _survivor2_ and _eden_ is cleaned.
+* Objects are moved from _survivor1_ to _survivor2_(With compaction) and _survivor1_ is cleaned.
+
+**Mark, Sweep and compaction**
+* Old partition algorithm.
+* Active are marked, Garbage is swiped. 
+* Active objects are compacted in one corner for less space waste. 
+ 
+***
+
 **Algorithms Pointers:**
 * Garbage collection is automated in all modern programming languages like java, python , GO etc.
 * Tricolor mark and sweep is most popular:

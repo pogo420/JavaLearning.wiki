@@ -1,6 +1,36 @@
-Pointers:
+
+**What is Garbage?**
+* Unreachable object is garbage.
+* Garbage collector takes care of collection.
+* GC usually runs in demon threads.
+
+**Eligibility of GC:**
+* Nullify the reference variable or no reference.
+* Reassign the reference variable.
+* Objects created inside methods.
+* Island of isolation: Group of objects with only internal references.
+* When runtime finds free memomry is less.
+
+**Request to JVM to Run GC:**
+* System.gc()
+* runtime class gc()
+   * Singleton object feasible and created using factory method.
+   * Factory method --> (creating object using class name)
+   * `Runtime r = Runtime.getRuntime()`
+   * `r.freeMemory()`,  `r.totalMemory()` and `r.gc()`.
+   * Runtime method is more performant. 
+
+**Finalization:**
+* Clean up activity on the object to be destroyed.
+* finalize method is associated with Object class, so available in all java class. 
+* When a object is destroyed , finalize method of the class is destroyed.
+* JVM ignores _uncaught exception_ in finalize but when user calls finalize its not ignored.
+* Garbage collector calls finalize method for an object only _once_ even if its eligible for GC _multiple times_.
+
+***
+
+**Algorithms Pointers:**
 * Garbage collection is automated in all modern programming languages like java, python , GO etc.
-* What is Garbage?: Unreachable object is garbage.
 * Tricolor mark and sweep is most popular:
    * When an object is created its marked Black.
    * When An object is not reachable we make it black.
@@ -20,27 +50,3 @@ Pointers:
 * This is reverse of our optimization.
 * We divide old region into sectors, if a old object has reference to young dead we mark that sectors dirty. (_How do they do that ? Need clarification_)
 * We check only that sector in old region not complete region.
-
-***
-
-Eligibility of GC:
-* Nullify the reference variable or no reference.
-* Reassign the reference variable.
-* Objects created inside methods.
-* Island of isolation: Group of objects with only internal references.
-
-GC usually runs in demon threads.
-
-Request to JVM to Run GC:
-* System.gc()
-* runtime class gc()
-   * Singleton object feasible and created using factory method.
-   * Factory method --> (creating object using class name)
-   * `Runtime r = Runtime.getRuntime()`
-   * `r.freeMemory()`,  `r.totalMemory()` and `r.gc()`.
-   * 
-
-Finalization. 
-
-
-

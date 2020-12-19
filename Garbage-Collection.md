@@ -20,3 +20,27 @@ Pointers:
 * This is reverse of our optimization.
 * We divide old region into sectors, if a old object has reference to young dead we mark that sectors dirty. (_How do they do that ? Need clarification_)
 * We check only that sector in old region not complete region.
+
+***
+
+Eligibility of GC:
+* Nullify the reference variable or no reference.
+* Reassign the reference variable.
+* Objects created inside methods.
+* Island of isolation: Group of objects with only internal references.
+
+GC usually runs in demon threads.
+
+Request to JVM to Run GC:
+* System.gc()
+* runtime class gc()
+   * Singleton object feasible and created using factory method.
+   * Factory method --> (creating object using class name)
+   * `Runtime r = Runtime.getRuntime()`
+   * `r.freeMemory()`,  `r.totalMemory()` and `r.gc()`.
+   * 
+
+Finalization. 
+
+
+

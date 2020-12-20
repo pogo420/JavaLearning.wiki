@@ -63,11 +63,11 @@
 **Popular Algorithms**
 |Algorithms|Comments|
 |---|---|
-|Serial collector| single threaded, low footprint and high latency|
-|Parallel collector| Multi threaded, larger foot print than serial. When uses all cores application needs to wait, unpredictable latency|
-|CMS collector or concurrent mark and sweep | Larger foot print and lower latency|
-|G1 or Garbage 1 collector|Predictable latency, soft target of max latency, Higher foot print|
-|shenondoah algorithm|Lower latency then G1|
+|Serial collector| single threaded, low footprint, perfect for embedded|
+|Parallel collector| Multi threaded, larger foot print than serial. When uses all cores application needs to wait, unpredictable latency, higher throughput: it can use MT to close GC operations|
+|CMS collector or concurrent mark and sweep | Larger foot print, lower latency, lower throughput, concurrent: code stop will be there but for small time|
+|*G1 or Garbage 1 collector*|Predictable latency, soft target of max latency, Higher foot print and no dedicated Old and young generation it divides heap into multiple generations|
+|shenondoah algorithm|Lower latency then G1 + predictable latency + higher footprint|
 
 ***
 

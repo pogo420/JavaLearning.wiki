@@ -11,3 +11,4 @@
 
 _Protected is perfect for frameworks. To use in different subclass we need to extend the subclass._
 
+_Default members are only visible in same package. Can’t be accessed outside the package._

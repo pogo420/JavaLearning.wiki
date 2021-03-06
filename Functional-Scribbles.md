@@ -10,7 +10,7 @@
 * Example:
 `Function<Integer, Integer> incFunc = x -> x++;` 
 * We use `apply` to run a function, `accept` for consumer, `test` for predicate.
-* For chaining functions we use `andThen()`
+* For chaining functions we use `andThen()` and predicates with `and`.
 * Example: `func1.andThen(func2).andThen(func3).apply(value)`
 
 * There are builtin functional interfaces available as well, 

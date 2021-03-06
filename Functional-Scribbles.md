@@ -9,7 +9,7 @@
 * Functional interfaces acts as type for `lambda`
 * Example:
 `Function<Integer, Integer> incFunc = x -> x++;` 
-* We use `apply` to run a function and `accept` for consumer.
+* We use `apply` to run a function, `accept` for consumer, `test` for predicate.
 * For chaining functions we use `andThen()`
 * Example: `func1.andThen(func2).andThen(func3).apply(value)`
 

@@ -20,6 +20,6 @@
 |Predicate|Takes single value and returns boolean, used in filters|
 |Function|Takes one input and returns one output|
 |Consumer|Single input void return type|
-|Supplier|No inputs but valid outputs|
+|Supplier|No inputs but valid output|
 
 * Bi -> two inputs.

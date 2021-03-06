@@ -9,7 +9,10 @@
 * Functional interfaces acts as type for `lambda`
 * Example:
 `Function<Integer, Integer> incFunc = x -> x++;` 
-* We use apply to run a function.
+* We use `apply` to run a function.
+* For chaining functions we use `andThen()`
+* Example: `func1.andThen(func2).andThen(func3).apply(value)`
+
 * There are builtin functional interfaces available as well, 
 
 |Name| comments|

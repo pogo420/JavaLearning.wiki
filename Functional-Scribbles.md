@@ -9,6 +9,7 @@
 * Functional interfaces acts as type for `lambda`
 * Example:
 `Function<Integer, Integer> incFunc = x -> x++;` 
+* We use apply to run a function.
 * There are builtin functional interfaces available as well, 
 
 |Name| comments|

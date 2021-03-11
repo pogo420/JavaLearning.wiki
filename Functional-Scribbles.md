@@ -23,3 +23,4 @@
 |Supplier|No inputs but valid output|
 
 * Bi -> two inputs.
+* Java streams enables us better framework for filtering data.

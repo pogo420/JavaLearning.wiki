@@ -24,3 +24,9 @@
 
 * Bi -> two inputs.
 * Java streams enables us better framework for filtering data.
+
+#### Function properties:
+* No state.
+* No side effects.
+* Higher order functions.
+* Pure Function.

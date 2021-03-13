@@ -11,7 +11,7 @@ public abstract class AutoCheck{
    abstract String getId();
 
    static AutoCheck(String id, String name){
-       return AutoValue_AutoCheck(id, name);
+       return new AutoValue_AutoCheck(id, name);
    }
 }
 ```
@@ -33,7 +33,7 @@ public abstract class AutoCheck{
 
    public static Builder builder(){
        // return builder object
-       return AutoValue_AutoCheck.Builder();      
+       return new AutoValue_AutoCheck.Builder();      
    }
 
 }

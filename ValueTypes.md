@@ -1,6 +1,6 @@
 Pointers:
 * They are immutable classes.
-* obj1.equals(obj2) is true when values of obj1 and obj2 will be save.
+* obj1.equals(obj2) is true when values of obj1 and obj2 will be same.
 * Dependency `autovalue` helps us with this.
 * Define a abstract class and annotate, it will generate remaining code base.
 

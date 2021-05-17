@@ -9,3 +9,11 @@
 * Item can be a byte or character based on stream type. 
 
 ## Stream Types:
+* Based on element type there are two types of stream.
+   * Character Streams: Each element is a character, or 16 bits. All class ending with Reader or Writer are character streams.
+   * Byte Streams: Each element is a byte, or 8 bits. All classes ending with Streams are byte streams.
+* Character streams are often "wrappers" for byte streams.
+   * `FileReader` uses `FileInputStream`.
+   * `FileWriter` uses `FileOutputStream`.
+* Two general-purpose byte-to-character "bridge" streams: `InputStreamReader` and `OutputStreamWriter`.
+* Buffered streams are used avoid one element per instant read/write. We store elements in a temporary memory. Read or write when buffer is full.

@@ -12,7 +12,7 @@
 * Publisher -> Data source `subscribe()`
 * Subscriber -> `onNext()/onError()/onComplete()/onSubscribe()`
 * Subscription -> `request()/cancel()`
-* Processor
+* Processor -> Extends `Subscriber` and `Publisher`
 
 ## Reactive stream success case:
 * Subscriber subscribe> Publisher

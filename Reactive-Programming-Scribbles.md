@@ -29,3 +29,10 @@
 * Subscriber <onError Publisher
 * In reactive streams: Error/ Exception is treated as data not like traditional exception.
 * No data flow after exception.
+
+## Reactive types:
+* Flux and mono are reactive types for reactive streams specifications.
+* Flux -> 0 to N elements
+* Mono -> 0 to 1 element.
+* Reactive classes have operators for data processing.
+

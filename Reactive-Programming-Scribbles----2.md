@@ -16,3 +16,8 @@
 ## `Transfrom`
 * It takes function as input and return a reactive streams.
 * Useful for complex logic. 
+
+## `switchIfEmpty` and `defaultIfEmpty`
+* Handles null data.
+* `switchIfEmpty` excepts an Reactive Stream returns a Reactive Stream
+* `defaultIfEmpty` returns a default value if data in pipeline is null.

@@ -9,4 +9,5 @@
 * Similar like `FlatMap` but preserves the ordering of streams unlike `FlatMap`.
 * Takes more time than `FlatMap`, because of ordering.
 
-
+## `FlatMapMany`
+* Operator for Mono to Flux conversions.

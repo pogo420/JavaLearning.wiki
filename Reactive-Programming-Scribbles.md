@@ -39,3 +39,6 @@
 ## Reactive streams:
 * Reactive streams are immutable in nature.
 
+## Map vs Flatmap:
+* Flatmap for 1 to N transform and asynchronous.
+* Map for 1 to 1 transforms, simple and synchronous. 

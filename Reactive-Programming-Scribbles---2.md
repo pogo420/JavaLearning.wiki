@@ -11,3 +11,4 @@
 
 ## `FlatMapMany`
 * Operator for Mono to Flux conversions.
+* Returning `Flux` in `Mono` Pipeline.

@@ -36,3 +36,6 @@
 * Mono -> 0 to 1 element.
 * Reactive classes have operators for data processing.
 
+## Reactive streams:
+* Reactive streams are immutable in nature.
+

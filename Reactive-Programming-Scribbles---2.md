@@ -12,3 +12,7 @@
 ## `FlatMapMany`
 * Operator for Mono to Flux conversions.
 * Returning `Flux` in `Mono` Pipeline.
+
+## `Transfrom`
+* It takes function as input and return a reactive streams.
+* Useful for complex logic. 

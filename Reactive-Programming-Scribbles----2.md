@@ -27,3 +27,7 @@
 * `concat` subscribes to publisher sequentially but `merge` does in interleaved fashion(both publishers in one).
 * `concatWith` and `mergeWith` is an instance method, present in mono as flux object. 
 * We can generate another flux by adding mono/flux publisher via `concatWith` and `mergeWith`.
+
+## Zip
+* zip by taking one element from each publisher.
+* Data will come as tuple.

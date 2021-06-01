@@ -26,4 +26,4 @@
 * `concat()` and `merge()` is a static of flux class.
 * `concat` subscribes to publisher sequentially but `merge` does in interleaved fashion(both publishers in one).
 * `concatWith` and `mergeWith` is an instance method, present in mono as flux object. 
-* We can generate another flux by adding mono/flux publisher via `concatWith and `mergeWith`.
+* We can generate another flux by adding mono/flux publisher via `concatWith` and `mergeWith`.

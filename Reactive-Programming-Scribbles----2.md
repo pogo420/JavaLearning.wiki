@@ -31,3 +31,4 @@
 ## Zip
 * zip by taking one element from each publisher.
 * Data will come as tuple.
+* perfect for merging streams, or creating a new objects by combining streams.

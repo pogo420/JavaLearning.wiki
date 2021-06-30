@@ -3,6 +3,8 @@
 * These operators do not have side effect, they don't modify the data streams.
 
 ## Exceptions 
-|Recovery from exception|Take action and throw an exception|
+|Recovery from exception|Take action and throw an exception(No recovery)|
 |---|---|
-|onErrorReturn(), onErrorResume() and onErrorContinue()| onErrorMap() and doOnError()|
+|onErrorReturn() -> Default value after __any error__| onErrorMap() -> transform one exception type to another, reactive flow is completed after that|
+|onErrorResume() -> lambda for alternative stream and input value is error type, __acting based on error type__ |doOnError() -> Like try catch, Acting based on the error type|
+|onErrorContinue() -> Ignore error and continue. Act on the error|

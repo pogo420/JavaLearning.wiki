@@ -14,6 +14,10 @@
 
 |Retry method|comment|
 |---|---|
-|retry()| infinite retry|
-|retry(N)| after first failure N times|
-|retryWhen()| backoff limit, retry delay, exception filter| 
+|`retry()`| infinite retry|
+|`retry(N)`| after first failure N times|
+|`retryWhen()`| backoff limit, retry delay, exception filter| 
+
+## Repeat
+* Repeat sequences after `onComplete()` , it works when these is no exception.
+* `repeat()` (repeated once) and `repeat(N)` variety available.

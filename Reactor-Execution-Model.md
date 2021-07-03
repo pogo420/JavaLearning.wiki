@@ -11,3 +11,5 @@
 * App operators after `publishOn` will be in parallel thread.
 * `subscribeOn(Subscriber s)` -> impacts the **complete** reactive pipeline, unlike `publishOn(Scheduler s)` it affects operators below it.
 * Using `subscribeOn(Subscriber s)` we can get data from sources in multiple threads, for `publishOn(Scheduler s)` multiple threads are initiated below `publishOn`.
+
+* **For Blocking Calls** -> Wrap it with Mono/Flux and use `subscribeOn` for making in non blocking. It will be handled in different thread.

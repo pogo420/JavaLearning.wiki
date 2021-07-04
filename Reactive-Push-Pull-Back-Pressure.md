@@ -6,3 +6,9 @@
 * This model is called push model.
 * With back pressure, subscriber send a `request(N)` event to publisher. Publisher return N data via N `noNext()` event.
 * When a subscriber cancel a data movement, it sends `cancel()` event to publisher and publisher acknowledges with `onCancel()` event.
+
+## Back pressure operators in Reactor:
+
+* It stores, the data from publisher in internal queue.
+* We can fetch it on the go.
+

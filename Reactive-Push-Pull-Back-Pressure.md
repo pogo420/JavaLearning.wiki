@@ -12,8 +12,9 @@
 * It stores, the data from publisher in internal queue.
 * We can fetch it on the go.
 * It reduces publisher - subscriber to and fro.
-* `onBackPressureDrop()` buffers all element from publisher.
-* `onBackPressureBuffer()` buffers data from publisher based on the mentioned buffer size.
+* `onBackPressureDrop()` buffers all element from publisher. Overrides the `request()` in `subscribe()` event. 
+* `onBackPressureBuffer()` buffers data from publisher based on the mentioned buffer size. Overrides the `request()` in `subscribe()` event.
+
 
 
 

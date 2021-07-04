@@ -13,3 +13,4 @@
 * Using `subscribeOn(Subscriber s)` we can get data from sources in multiple threads, for `publishOn(Scheduler s)` multiple threads are initiated below `publishOn`.
 
 * **For Blocking Calls** -> Wrap it with Mono/Flux and use `subscribeOn` for making in non blocking. It will be handled in different thread.
+* We can achieve concurrent execution using `flatMap` with reactive type and `subscribeOn`.

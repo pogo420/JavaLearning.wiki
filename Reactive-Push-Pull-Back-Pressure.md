@@ -11,4 +11,6 @@
 
 * It stores, the data from publisher in internal queue.
 * We can fetch it on the go.
+* It reduces publisher - subscriber to and fro.
+
 

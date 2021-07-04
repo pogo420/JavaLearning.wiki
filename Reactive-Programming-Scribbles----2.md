@@ -2,8 +2,9 @@
 * Reactive streams are immutable in nature.
 
 ## `Map` vs `FlatMap`:
-* Flatmap for 1 to N transform and asynchronous.
-* Map for 1 to 1 transforms, simple and synchronous. 
+* `FlatMap` for 1 to N transform and asynchronous.
+* `FlatMapSequential` -> Maintains the order of elements.
+* `Map` for 1 to 1 transforms, simple and synchronous. 
 
 ## `ConcatMap`:
 * Similar like `FlatMap` but preserves the ordering of streams unlike `FlatMap`.

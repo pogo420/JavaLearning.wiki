@@ -14,3 +14,13 @@
 
 * **For Blocking Calls** -> Wrap it with Mono/Flux and use `subscribeOn` for making in non blocking. It will be handled in different thread.
 * We can achieve concurrent execution using `flatMap` with reactive type and `subscribeOn`.
+```
+Flux.fromIterable(namesList)
+                .flatMap(
+                        name -> {  // another approach for concurrent execution; FlatMap + reactive + subscribeOn
+                            return Mono.just(name)
+                                    .map(this::upperCase)
+                                    .subscribeOn(Schedulers.parallel());
+                        }
+                )
+```

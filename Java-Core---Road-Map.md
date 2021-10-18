@@ -9,6 +9,5 @@ Personal wiki for documenting java learning. Here is the index.
 |4| JVM internals ||
 |5| Garbage collection internals||
 |6| JDBC ||
-|7| Spring||
-|8| Concurrency||
+|7| Concurrency||
 
